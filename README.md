@@ -4,7 +4,7 @@ I'm in my second Master's at the **University of Lorraine** (Metz, France), in C
 
 I work where hardware meets software: VHDL on FPGAs, firmware on microcontrollers, and the code that runs AI models on small boards like the Raspberry Pi 5. Most of my repos ask one measurable question and try to answer it honestly, with tests in CI and the scripts that produced every number.
 
-**Looking for a 4 to 6-month end-of-studies internship from March 2027** in FPGA / digital design, embedded systems or embedded AI (France, Germany or Luxembourg).
+**Looking for a 4 to 6-month end-of-studies internship from March 2027** in FPGA / digital design, embedded systems or embedded AI.
 
 ---
 
