@@ -35,4 +35,4 @@ These have a release, passing CI and results I can defend.
 English · French · Spanish · Arabic · Kabyle
 
 ### Contact
-[LinkedIn](https://www.linkedin.com/in/mohamed-amine-belkacem-262582391/) · [Portfolio](https://amineb.pages.dev)
+[LinkedIn](https://www.linkedin.com/in/amine-belkacem55/) · [Portfolio](https://amineb.pages.dev)
