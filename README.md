@@ -14,6 +14,7 @@ These have a release, passing CI and results I can defend.
 
 | Project | What I did | Stack |
 |---|---|---|
+| [**int8 NEON inference engine**](https://github.com/amine-belkacem/int8-neon-inference-pi5) | My own int8 inference engine in C for a EuroSAT CNN, then `SDOT` kernels in NEON and a thread pool. It gives the same bytes as the integer reference on all 4,050 test tiles, and classifies a tile in 0.96 ms on a Pi 5: 2.4x faster than ONNX Runtime int8, in 4.8 MB instead of 71 MB. | C · ARM NEON · ONNX Runtime · CMake |
 | [**FP8 MAC unit**](https://github.com/amine-belkacem/fp8-mac-vhdl) | Multiply-accumulate operator in FP8 (E4M3) for AI inference. Synthesized on a Cyclone IV (about 6 % of the chip), checked with self-checking testbenches. | VHDL · Quartus · Questa · GHDL |
 | [**French BPE tokenizer**](https://github.com/amine-belkacem/french-bpe-tokenizer) | Byte-level BPE written from scratch and trained on French Wikipedia. The same text costs 27 % more tokens with GPT-4's tokenizer than with mine (11 % with GPT-4o's). My C99 encoder gives exactly the Python ids and runs at 14 MB/s on a Pi 5, under ASan and UBSan in CI. | Python · C99 · pytest |
 | [**Fraud detection under an alert budget**](https://github.com/amine-belkacem/fraud-detection-alert-budget) | Fraud models at 0.17 % prevalence, judged the way a fraud team would: temporal split, alert budget, cost in euros, bootstrap intervals. XGBoost catches 80 % of frauds at 0.1 % false positives; a random split would have overstated PR-AUC by 0.07. | Python · scikit-learn · XGBoost |
