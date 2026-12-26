@@ -1,6 +1,6 @@
 ## Hi, I'm Mohamed Amine Belkacem
 
-I'm in my second Master's at the **University of Lorraine** (Metz, France), in Communicating Electronic Systems. Before that I did a first Master's in **Embedded Systems Electronics** at USTHB, Algiers.
+I'm in my second Master's at the **University of Lorraine** (Metz, France), in Communicating Electronic Systems. Before that I did a first Master's in **Embedded Systems Electronics** at USTHB.
 
 I work where hardware meets software: VHDL on FPGAs, firmware on microcontrollers, and the code that runs AI models on small boards like the Raspberry Pi 5. Most of my repos ask one measurable question and try to answer it honestly, with tests in CI and the scripts that produced every number.
 
@@ -47,7 +47,7 @@ Not finished, but these already have published results.
 - **Tools:** Python, pytest, Qt 6, CMake, Git, GitHub Actions, Flask, MATLAB
 
 ### Languages
-English · French · Spanish · Arabic · Kabyle
+English · French · Spanish · Kabyle
 
 ### Contact
 [LinkedIn](https://www.linkedin.com/in/amine-belkacem55/) · [Portfolio](https://amineb.pages.dev)
